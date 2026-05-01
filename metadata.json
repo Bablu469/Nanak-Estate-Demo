@@ -1,0 +1,9 @@
+{
+  "name": "Nanak Estate",
+  "description": "Ultra-modern luxury real estate platform based in Panipat, Haryana, India. Featuring cinematic visuals, smooth interactions, and a premium property portfolio.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
